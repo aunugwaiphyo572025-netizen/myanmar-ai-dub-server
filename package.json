@@ -1,0 +1,14 @@
+
+{
+  "name": "myanmar-ai-dub-server",
+  "version": "1.0.0",
+  "description": "Myanmar AI Dub Studio Video Upload API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}
